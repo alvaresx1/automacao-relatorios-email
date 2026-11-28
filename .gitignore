@@ -1,0 +1,22 @@
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Relatórios baixados e perfil do navegador
+*.csv
+*.xlsx
+*.xls
+*.zip
+perfil/
+
+# Logs e sistema
+*.log
+.DS_Store
+Thumbs.db
